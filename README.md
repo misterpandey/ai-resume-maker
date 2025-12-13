@@ -1,30 +1,56 @@
+
 # AI Resume Builder
 
-*Automatically synced with your [v0.app](https://v0.app) deployments*
+A modern, AI-powered resume builder built with Next.js, TypeScript, Stripe, and Supabase.
 
-[![Deployed on Vercel](https://img.shields.io/badge/Deployed%20on-Vercel-black?style=for-the-badge&logo=vercel)](https://vercel.com/nk10students-projects/v0-ai-resume-builder)
-[![Built with v0](https://img.shields.io/badge/Built%20with-v0.app-black?style=for-the-badge)](https://v0.app/chat/czpzihvcOjB)
+## Features
 
-## Overview
+- AI-assisted resume creation
+- Modern, responsive UI
+- User authentication
+- Stripe payments integration
+- Dashboard for managing resumes
+- Supabase backend for data storage
 
-This repository will stay in sync with your deployed chats on [v0.app](https://v0.app).
-Any changes you make to your deployed app will be automatically pushed to this repository from [v0.app](https://v0.app).
+## Tech Stack
 
-## Deployment
+- [Next.js](https://nextjs.org/)
+- [TypeScript](https://www.typescriptlang.org/)
+- [Stripe](https://stripe.com/)
+- [Supabase](https://supabase.com/)
+- [PostCSS](https://postcss.org/)
+- [pnpm](https://pnpm.io/)
 
-Your project is live at:
+## Getting Started
 
-**[https://vercel.com/nk10students-projects/v0-ai-resume-builder](https://vercel.com/nk10students-projects/v0-ai-resume-builder)**
+### Prerequisites
 
-## Build your app
+- Node.js (v16+)
+- pnpm
 
-Continue building your app on:
+### Installation
 
-**[https://v0.app/chat/czpzihvcOjB](https://v0.app/chat/czpzihvcOjB)**
+1. Clone the repository:
+    ```sh
+    git clone https://github.com/your-username/ai-resume-builder.git
+    cd ai-resume-builder
+    ```
 
-## How It Works
+2. Install dependencies:
+    ```sh
+    pnpm install
+    ```
 
-1. Create and modify your project using [v0.app](https://v0.app)
-2. Deploy your chats from the v0 interface
-3. Changes are automatically pushed to this repository
-4. Vercel deploys the latest version from this repository
+3. Copy `.env.example` to `.env` and fill in your environment variables.
+
+4. Run database setup (if needed):
+    ```sh
+    pnpm run db:setup
+    ```
+
+### Development
+
+Start the development server:
+
+```sh
+pnpm dev
